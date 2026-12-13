@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: reachlens-demo
+    runtime: python
+    plan: free
+    buildCommand: python -m pip install -r requirements.txt && python build_demo.py
+    startCommand: python serve.py
+    healthCheckPath: /health
+    envVars:
+      - key: FIREBASE_PROJECT_ID
+        value: reachlens-ai
+      - key: FIREBASE_WEB_API_KEY
+        sync: false
+      - key: FIREBASE_WEB_APP_ID
+        sync: false

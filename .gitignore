@@ -1,0 +1,17 @@
+/.env*
+/.venv/
+/dataset/
+/demo_inputs/
+/output.csv
+/log.txt
+__pycache__/
+*.py[cod]
+*.log
+*.sqlite*
+*.zip
+*.pem
+*.key
+*service-account*.json
+*firebase-adminsdk*.json
+*.jsonl
+/evaluation/

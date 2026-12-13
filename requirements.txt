@@ -1,0 +1,6 @@
+fastapi==0.168.0
+uvicorn==0.56.0
+pydantic==2.14.4
+google-auth==2.63.5
+requests==2.34.2
+httpx==0.29.0
